@@ -1,0 +1,92 @@
+[
+  {
+    "type": "Infrastructure",
+    "description": "Large pothole in the middle of a high-speed main road.",
+    "location": "Civil Lines, Main Crossing",
+    "urgency": "High",
+    "seriousness": "High",
+    "score": 88,
+    "label": "HIGH"
+  },
+  {
+    "type": "Sanitation",
+    "description": "Garbage bin is full and hasn't been cleared for 2 days.",
+    "location": "Residential Area, Lane 4",
+    "urgency": "Medium",
+    "seriousness": "Medium",
+    "score": 35,
+    "label": "LOW"
+  },
+  {
+    "type": "Utilities",
+    "description": "Live electric wire hanging low after the rain, sparking.",
+    "location": "Near Public School",
+    "urgency": "Immediate",
+    "seriousness": "Critical",
+    "score": 98,
+    "label": "HIGH"
+  },
+  {
+    "type": "Administrative",
+    "description": "Delay in processing a birth certificate application.",
+    "location": "Municipal Office",
+    "urgency": "Low",
+    "seriousness": "Low",
+    "score": 22,
+    "label": "LOW"
+  },
+  {
+    "type": "Public Health",
+    "description": "Contaminated water supply in the entire block; multiple illnesses reported.",
+    "location": "Sector B, Housing Colony",
+    "urgency": "High",
+    "seriousness": "Critical",
+    "score": 84,
+    "label": "HIGH"
+  },
+  {
+    "type": "Street Lighting",
+    "description": "Streetlights are not working in a busy market area at night.",
+    "location": "Market Road",
+    "urgency": "Medium",
+    "seriousness": "Medium",
+    "score": 56,
+    "label": "MEDIUM"
+  },
+  {
+    "type": "Roads",
+    "description": "Broken speed breaker causing frequent minor accidents.",
+    "location": "School Zone Road",
+    "urgency": "High",
+    "seriousness": "High",
+    "score": 76,
+    "label": "HIGH"
+  },
+  {
+    "type": "Sanitation",
+    "description": "Overflowing sewage near residential homes; foul smell.",
+    "location": "Ward 12, Block C",
+    "urgency": "High",
+    "seriousness": "High",
+    "score": 79,
+    "label": "HIGH"
+  },
+  {
+    "type": "Administrative",
+    "description": "Need correction in property tax record.",
+    "location": "Online Portal",
+    "urgency": "Low",
+    "seriousness": "Low",
+    "score": 28,
+    "label": "LOW"
+  },
+  {
+    "type": "Water Supply",
+    "description": "Water pressure is very low for the past week.",
+    "location": "Ward 5, Lane 2",
+    "urgency": "Medium",
+    "seriousness": "Medium",
+    "score": 52,
+    "label": "MEDIUM"
+  }
+]
